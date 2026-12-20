@@ -1,5 +1,5 @@
 import { bindAppShell } from './ui/app-shell.js?v=58-r14';
-import { initOnlineApp } from './online/online-app.js?v=60';
+import { initOnlineApp } from './online/online-app.js?v=61-r6';
 
 bindAppShell();
 await initOnlineApp();

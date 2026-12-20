@@ -29,7 +29,18 @@ export function prepareThrowGestures() {
   }
 }
 
+const PIXAR_THROW_STAGE_POINTS = {
+  top: [0.498, 0.236],
+  left: [0.135, 0.446],
+  right: [0.865, 0.446],
+};
+
 export function throwOrigin(stage, portrait, seat) {
+  if (portrait?.dataset.pixarSeat === 'true' && PIXAR_THROW_STAGE_POINTS[seat]) {
+    const table = stage.getBoundingClientRect();
+    const [nx, ny] = PIXAR_THROW_STAGE_POINTS[seat];
+    return new DOMPoint(table.left + nx * table.width, table.top + ny * table.height);
+  }
   const fingertip = FINGERTIPS[portrait?.dataset.characterId]?.[SEATS.indexOf(seat)] || SEAT_POINTS[seat];
   if (!fingertip) return null;
   const [x, y] = fingertip;
@@ -51,6 +62,7 @@ export function throwOrigin(stage, portrait, seat) {
 }
 
 export function createThrowGesture(portrait, seat) {
+  if (portrait?.dataset.pixarSeat === 'true') return null;
   if (!portrait?.complete || !portrait.naturalWidth || !SEAT_POINTS[seat]) return null;
   const canvas = document.createElement('canvas');
   canvas.className = `${portrait.className} domino-throw-wrist`;

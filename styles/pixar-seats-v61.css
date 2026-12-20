@@ -1,0 +1,125 @@
+/* V61 Pixar 3D Seated Characters — strictly scoped to Domino table seats on Luxe/personalized styles.
+   Never alters Poker, portal avatars, end-of-match celebrations, board geometry, or click hitboxes. */
+
+.pixar-stage-layer {
+  position: absolute;
+  inset: auto;
+  left: 0;
+  top: -14%;
+  width: 100%;
+  height: 114%;
+  z-index: 1;
+  pointer-events: none !important;
+  user-select: none;
+  overflow: visible;
+  display: none;
+}
+
+#casino-stage[data-room-style="luxe"] .pixar-stage-layer.is-active {
+  display: block;
+}
+#casino-stage[data-domino-ceremony="match"] .pixar-stage-layer {
+  opacity: 0 !important;
+}
+
+.domino-ceremony-seat--top.is-winner > .domino-ceremony-winner-video {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  height: 45.8%;
+  width: auto;
+  aspect-ratio: 1280 / 628;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 .4cqw .38cqw #060301b0);
+}
+
+.pixar-stage-layer * {
+  pointer-events: none !important;
+  user-select: none;
+}
+
+/* Hide original photographic plate cleanly when replaced by Pixar 3D seat (DOM kept for throwOrigin metadata) */
+#casino-stage[data-room-style="luxe"] .scene-player-plate[data-pixar-seat="true"],
+#casino-stage[data-room-style="luxe"]:has(.pixar-stage-layer.is-active) .player-medallion-layer {
+  opacity: 0 !important;
+}
+
+/* Velvet emerald armchairs anchored pixel-exact to the 1586 x 992 table scene */
+.pixar-chair {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  opacity: 0;
+  filter: drop-shadow(0 0.5cqh 1.2cqh rgba(0, 0, 0, 0.52));
+}
+.pixar-chair.is-visible {
+  opacity: 1;
+}
+
+/* Subtle wood-rim contact shadows right under resting forearms */
+.pixar-rim-shadow {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(4, 2, 0, 0.72) 0%, rgba(4, 2, 0, 0.30) 55%, transparent 78%);
+  filter: blur(4px);
+  opacity: 0;
+}
+.pixar-rim-shadow.is-visible {
+  opacity: 1;
+}
+.pixar-rim-shadow--top   { left: 43.2%; top: 31.4%; width: 13.4%; height: 2.5%; }
+.pixar-rim-shadow--left  { left: 6.4%;  top: 49.4%; width: 13.4%; height: 3.1%; transform: rotate(-4deg); }
+.pixar-rim-shadow--right { left: 80.2%; top: 49.4%; width: 13.4%; height: 3.1%; transform: rotate(4deg); }
+
+/* Static Pixar 3D transparent cutout seats */
+.pixar-seat-char {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  opacity: 0;
+}
+.pixar-seat-char.is-visible {
+  opacity: 1;
+}
+.pixar-seat-char img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0.5cqh 1.0cqh rgba(0, 0, 0, 0.42));
+}
+
+/* Transparent VP9 video rigs (idle loops + Thomas 51 double-buffered top rig) */
+.pixar-video-rig {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  display: none;
+  overflow: visible;
+}
+.pixar-video-rig.is-active {
+  display: block;
+}
+.pixar-video-rig video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: transparent;
+  filter: drop-shadow(0 0.5cqh 1.0cqh rgba(0, 0, 0, 0.44));
+}
+
+/* Double-buffer layering for zero-flash clip transitions on Thomas Top */
+.pixar-video-rig--thomas video {
+  opacity: 0;
+  transition: opacity 0.08s linear;
+}
+.pixar-video-rig--thomas video.is-front {
+  opacity: 1;
+  z-index: 2;
+}
+.pixar-video-rig--thomas video.is-back {
+  opacity: 0;
+  z-index: 1;
+}

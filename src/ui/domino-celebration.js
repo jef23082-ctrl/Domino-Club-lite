@@ -11,8 +11,9 @@ const pose = (characterId, seat, kind) => {
     : source(`poses/${characterId}-${seat}-${kind}.webp`);
 };
 const supported = characterId => PLAYER_CUTOUT_ORDER.includes(characterId);
+export const hasDominoMatchScene = players => players.length === 3 && players.every(player => supported(player.characterId));
 
-export function createDominoCelebration(stage) {
+export function createDominoCelebration(stage, { matchWinnerVideo = () => '' } = {}) {
   const create = (tag, name) => Object.assign(stage.ownerDocument.createElement(tag), { className: name });
   const image = (name, alt = '') => Object.assign(create('img', name), { alt, draggable: false });
   const lounge = image('domino-ceremony-lounge');
@@ -29,7 +30,7 @@ export function createDominoCelebration(stage) {
   for (const layer of [lounge, back, actors, front]) layer.setAttribute('aria-hidden', 'true');
   stage.append(lounge, back, actors, award, front);
   const loaded = new Map();
-  let currentKey = '', castKey = '', stopEffects, stopSound;
+  let currentKey = '', castKey = '', stopEffects, stopSound, winnerVideo;
 
   function warm(url) {
     if (!loaded.has(url)) {
@@ -55,20 +56,50 @@ export function createDominoCelebration(stage) {
     stopEffects = stopSound = null;
     currentKey = '';
     castKey = '';
+    clearActors();
     delete stage.dataset.dominoCeremony;
+  }
+
+  function clearActors() {
+    winnerVideo?.pause();
+    winnerVideo = null;
+    actors.replaceChildren();
+  }
+
+  function animateWinner(frame, poseImage, url) {
+    const video = create('video', 'domino-ceremony-winner-video');
+    video.muted = true;
+    video.playsInline = true;
+    video.hidden = true;
+    video.preload = 'auto';
+    const restorePose = () => {
+      video.hidden = true;
+      poseImage.hidden = false;
+    };
+    video.addEventListener('playing', () => {
+      if (winnerVideo !== video) return;
+      video.hidden = false;
+      poseImage.hidden = true;
+    });
+    video.addEventListener('ended', restorePose);
+    video.addEventListener('error', restorePose);
+    winnerVideo = video;
+    frame.append(video);
+    video.src = url;
+    video.play().catch(restorePose);
   }
 
   function updateCast(players, winnerId) {
     if (!stage.dataset.dominoCeremony?.startsWith('match')) return;
-    const next = JSON.stringify([players, winnerId]);
+    const hasMatchScene = hasDominoMatchScene(players);
+    const winner = players.find(player => String(player.playerId) === String(winnerId));
+    const videoUrl = hasMatchScene && winner ? matchWinnerVideo(winner) : '';
+    const next = JSON.stringify([players, winnerId, videoUrl]);
     if (next === castKey) return;
     castKey = next;
-    const hasMatchScene = players.length === 3 && players.every(player => supported(player.characterId));
+    clearActors();
     stage.dataset.dominoCeremony = hasMatchScene ? 'match' : 'match-ribbon';
-    if (!hasMatchScene) {
-      actors.replaceChildren();
-      return;
-    }
+    if (!hasMatchScene) return;
     lounge.src = source('match-lounge.webp');
     actors.replaceChildren(...players.map(player => {
       const frame = create('div', `domino-ceremony-seat domino-ceremony-seat--${player.seat}`);
@@ -77,6 +108,7 @@ export function createDominoCelebration(stage) {
       const actor = image('domino-ceremony-pose');
       actor.src = pose(player.characterId, player.seat, won ? 'trophy' : 'applause');
       frame.append(actor);
+      if (won && videoUrl) animateWinner(frame, actor, videoUrl);
       return frame;
     }));
   }
@@ -98,7 +130,6 @@ export function createDominoCelebration(stage) {
       portrait.hidden = true;
     }
     if (match) updateCast(players, winnerId);
-    else actors.replaceChildren();
     stopEffects = runDominoCelebrationEffects(back, front, kind, elapsed);
     if (audible) {
       if (sound.playDominoCelebrationSound) stopSound = sound.playDominoCelebrationSound(kind, match ? elapsed : 0, DOMINO_FIREWORK_TIMES);

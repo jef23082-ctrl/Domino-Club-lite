@@ -1,5 +1,5 @@
 import { dominoGlide } from './domino-glide.js?v=59';
-import { createThrowGesture, throwOrigin } from './domino-throw-gesture.js?v=59';
+import { createThrowGesture, throwOrigin } from './domino-throw-gesture.js?v=61';
 
 const SVG_NS = 'http://www.w3.org/2000/svg';
 const RELEASE = 170;

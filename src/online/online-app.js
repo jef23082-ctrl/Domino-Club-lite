@@ -8,9 +8,10 @@ import { PLAYER_ASSETS } from '../config/player-assets.js?v=20261005T162819119';
 import { OPPONENT_REACTIONS, SELF_EMOTIONS } from '../config/reactions.js?v=20261005T162819119';
 import { createPremiumDomino, renderBoard, renderHand, renderOpponentRack, renderPlayerPlaque, renderPlayerWorkStatus } from '../ui/domino-renderer.js?v=20261005T162819119';
 import { renderCharacterPlate } from '../ui/scene-renderer.js?v=60';
-import { createDominoThrow } from '../ui/domino-throw.js?v=59-r2';
+import { createDominoThrow } from '../ui/domino-throw.js?v=61';
+import { createPixarSeatsController } from '../ui/pixar-seats.js?v=61-r6';
 import { prepareThrowGestures } from '../ui/domino-throw-gesture.js?v=59';
-import { createDominoCelebration } from '../ui/domino-celebration.js?v=60';
+import { createDominoCelebration, hasDominoMatchScene } from '../ui/domino-celebration.js?v=61-r4';
 import { fadeDominoCue, playDominoCue } from '../ui/domino-audio-cues.js?v=58-r14';
 import { playSound, unlockSound } from '../ui/sound-player.js?v=20261005T162819119';
 import { createBoudeVerdict, verdictReadyToStart } from '../ui/boude-verdict.js?v=20261005T162819119';
@@ -169,7 +170,6 @@ export async function initOnlineApp({ runtime: suppliedRuntime = null, session: 
     }
   });
   const leaderTrophy = createLeaderTrophy({ stage: document.querySelector('#casino-stage'), onSound: playSound });
-  const dominoCelebration = createDominoCelebration(document.querySelector('#casino-stage'));
   const state = {
     view: 'loading', profiles: [], profile: null, networkProfile: null, enterSceneOnStart: false,
     clientToken: '', roomCode: '', role: 'player', room: null,
@@ -205,6 +205,16 @@ export async function initOnlineApp({ runtime: suppliedRuntime = null, session: 
     getWorking: () => roomPlayers(state.room).find(player=>playerIsWorking(player.playerId))?.playerId,
     motionPreference: () => animations?.value || 'AUTO',
     isHoliday: isChristmasTable
+  });
+  const pixarSeats = createPixarSeatsController({
+    stage: scene,
+    motionPreference: () => animations?.value || 'AUTO'
+  });
+  const dominoCelebration = createDominoCelebration(scene, {
+    matchWinnerVideo: pixarSeats.matchTrophyVideo
+  });
+  animations?.addEventListener('change', () => {
+    if (state.room && portal?.isScene && portal.mode === 'domino') renderLiveScene(state.room);
   });
   const dominoThrow = createDominoThrow({
     stage: document.querySelector('#casino-stage'),
@@ -389,6 +399,7 @@ export async function initOnlineApp({ runtime: suppliedRuntime = null, session: 
     seasonalMascot.reset();
     leaderTrophy.reset();
     dominoCelebration.clear();
+    pixarSeats.clear();
     document.querySelector('#casino-stage').removeAttribute('data-work-hands-hidden');
     handInteractions?.cancel();
     handVisibility?.reset();
@@ -796,8 +807,13 @@ export async function initOnlineApp({ runtime: suppliedRuntime = null, session: 
   function renderWorkingIndicators() {
     if (state.view !== 'playing' || !state.room) return;
     seatedPlayers(state.room, state.leaderPlayerId).forEach((player, index) => {
-      const seat = document.querySelector(`#seat-${SEATS[index]}`);
-      if (seat) renderPlayerWorkStatus(seat, { name: player.name, working: playerIsWorking(player.playerId) });
+      const seatName = SEATS[index];
+      const seat = document.querySelector(`#seat-${seatName}`);
+      const working = playerIsWorking(player.playerId);
+      if (seat) renderPlayerWorkStatus(seat, { name: player.name, working });
+      if (seatName === 'top' && state.room.game?.roundStatus === 'playing') {
+        pixarSeats.syncThomasWorking(working);
+      }
     });
   }
 
@@ -1150,6 +1166,11 @@ export async function initOnlineApp({ runtime: suppliedRuntime = null, session: 
     if (state.renderedReactionId !== reactionId) {
       state.renderedReactionId = reactionId;
       playSound(`reaction-${fresh.effect}`);
+      pixarSeats.onReaction({
+        reaction: fresh,
+        senderSeat: seatForPlayer(fresh.senderId),
+        targetSeat: targetSeatName
+      });
     }
     state.reactionTimer = setTimeout(() => renderReaction(null), fresh.remaining + 40);
   }
@@ -1490,7 +1511,8 @@ export async function initOnlineApp({ runtime: suppliedRuntime = null, session: 
 
   function renderLiveScene(room) {
     const players = seatedPlayers(room, state.leaderPlayerId);
-    dominoCelebration.prepare(celebrationPlayers(room));
+    const cast = celebrationPlayers(room);
+    dominoCelebration.prepare(cast);
     preloadRoomResources({
       style: room.style,
       seats: players.map((player, index) => ({ seat: SEATS[index], characterId: characterIdForProfile(player) }))
@@ -1529,6 +1551,14 @@ export async function initOnlineApp({ runtime: suppliedRuntime = null, session: 
       });
       seat.classList.toggle('is-active', active);
       renderOpponentRack(seat, count);
+    });
+    pixarSeats.syncRoom({
+      room,
+      seated: players,
+      seatOrder: SEATS,
+      characterIdForProfile,
+      playerIsWorking,
+      matchScene: hasDominoMatchScene(cast)
     });
 
     renderTurnCountdown(room, players);

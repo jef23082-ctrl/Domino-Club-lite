@@ -1,6 +1,6 @@
 {
-  "version": "v60-christopher",
-  "generatedAt": "2026-11-23T22:11:46.062Z",
+  "version": "v61-r6",
+  "generatedAt": "2026-12-20T16:54:21.791Z",
   "files": [
     {
       "path": ".gitattributes",
@@ -11,6 +11,96 @@
       "path": ".nojekyll",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "DOMINO-V39.md",
+      "bytes": 1531,
+      "sha256": "c2adb54c81d9e5ff1abe70715d9e16479ae1d71057692027209d06528dccbc7c"
+    },
+    {
+      "path": "DOMINO-V50.md",
+      "bytes": 3840,
+      "sha256": "eab42f1295431d4aefe2fd13c75d8f5f5ec58158216cbe0e3dc3c82bacbdf2fa"
+    },
+    {
+      "path": "DOMINO-V51.md",
+      "bytes": 2990,
+      "sha256": "3aec6518d8a275bf6fb2dbced73a2812ff7702943e82df1910ec6f813c91868f"
+    },
+    {
+      "path": "DOMINO-V52.md",
+      "bytes": 1764,
+      "sha256": "e836c8abfd375b37435d71873914f40b96ac53a573a87d4b4a7b3979fda8a43f"
+    },
+    {
+      "path": "DOMINO-V53.md",
+      "bytes": 2107,
+      "sha256": "e0fc2da5ea027468cc9644cc6382bfd586ec1d865c7e0c01c5b78ca75e7ea256"
+    },
+    {
+      "path": "DOMINO-V54.md",
+      "bytes": 2265,
+      "sha256": "59f10251bde297f6e1f128dfb23251fbd27ad0fbb969c2274cf56f594121b871"
+    },
+    {
+      "path": "DOMINO-V55.md",
+      "bytes": 4293,
+      "sha256": "db26f1a75c378ae58b9448b06d93d2fbc4f32e1c2146d8687dac2042160d39f1"
+    },
+    {
+      "path": "DOMINO-V56.md",
+      "bytes": 1534,
+      "sha256": "39c13b5f4a857f70851a86d38bfcc97ddb337b50c1b0d0843f9311cd686e7498"
+    },
+    {
+      "path": "DOMINO-V57.md",
+      "bytes": 3312,
+      "sha256": "ebc30fba38a329f5609ba01a291f94271dfde42dd1686b5363f8d84bded71c99"
+    },
+    {
+      "path": "DOMINO-V58-NOEL.md",
+      "bytes": 8330,
+      "sha256": "dcc7dec730156af8dc67abf33ef5fd861c3dc118efeb37c3a3c5221432fc36a0"
+    },
+    {
+      "path": "LISEZ-MOI.txt",
+      "bytes": 27845,
+      "sha256": "7b8c5cbeb89a5c5f49c1bafc6742a9f8a69351de88e2c3a382a539190ba6516c"
+    },
+    {
+      "path": "POKER-V27.md",
+      "bytes": 1622,
+      "sha256": "9a1f45f33d621a8260d50a5274be55cd856f29441b1c33f60a83bd6af08443cc"
+    },
+    {
+      "path": "POKER-V28.md",
+      "bytes": 947,
+      "sha256": "8b0f60bb0e5e89d2497e729a717aec0436083d30631cc395a0d805ba7a60031d"
+    },
+    {
+      "path": "POKER-V29.md",
+      "bytes": 1160,
+      "sha256": "fade464c352b42ee21dc13ffc22142bb7a90e3ee05218d75c3dd31a917094cc3"
+    },
+    {
+      "path": "POKER-V30.md",
+      "bytes": 2823,
+      "sha256": "cb4558be102e40ac1547788b7b9f787e517c0d91444cde6e93258bdbd27fe720"
+    },
+    {
+      "path": "POKER-V31.md",
+      "bytes": 5091,
+      "sha256": "ff5b1ad5a9dff209603766a77492be9d9f8afdfb9e065c444740c70677feaf44"
+    },
+    {
+      "path": "README.md",
+      "bytes": 18,
+      "sha256": "ca460fe987ecea972d44cb8a6b81265c313a076edb00648627ef0007f8467180"
+    },
+    {
+      "path": "assets/audio/PIG-CREDITS.md",
+      "bytes": 982,
+      "sha256": "710387d38a8655b8e6b5ca86e06b9f867acdbe87c965819121f4f79a86b04167"
     },
     {
       "path": "assets/audio/cnoel.mp3",
@@ -31,11 +121,6 @@
       "path": "assets/audio/musique3.mp3",
       "bytes": 2810357,
       "sha256": "e4d84ed7652a5ddd73fff472fc9f3c96dd0bc20ba53fd3876e3f834e83e036e6"
-    },
-    {
-      "path": "assets/audio/PIG-CREDITS.md",
-      "bytes": 982,
-      "sha256": "710387d38a8655b8e6b5ca86e06b9f867acdbe87c965819121f4f79a86b04167"
     },
     {
       "path": "assets/audio/pig-grunt-erdie.ogg",
@@ -63,14 +148,19 @@
       "sha256": "5dbf4885ac33a6fad476f778fea063fa4ae9b456b8a843a4507b85c340191a23"
     },
     {
+      "path": "assets/christmas/v58/domino/audio/README.md",
+      "bytes": 470,
+      "sha256": "ff6c7acef366567001c348f1a461fbc6298d2e57adf94df24e00e8c9d645a596"
+    },
+    {
       "path": "assets/christmas/v58/domino/audio/nose-christmas-r2.wav",
       "bytes": 229364,
       "sha256": "50aa28795cb51b094849462e93e1ab756a6e70ff1575d693802563d523d342b6"
     },
     {
-      "path": "assets/christmas/v58/domino/audio/README.md",
-      "bytes": 470,
-      "sha256": "ff6c7acef366567001c348f1a461fbc6298d2e57adf94df24e00e8c9d645a596"
+      "path": "assets/christmas/v58/domino/flags/CREDITS.md",
+      "bytes": 1993,
+      "sha256": "40423de59589266e887813433e9bfc9d79c30e7d83fd441631eeeac5a10e1418"
     },
     {
       "path": "assets/christmas/v58/domino/flags/algeria.png",
@@ -86,11 +176,6 @@
       "path": "assets/christmas/v58/domino/flags/corsica.png",
       "bytes": 21239,
       "sha256": "2876340220c1bb74a29c11182718f74a957df6a49b7a915fdc789b34aa39caaa"
-    },
-    {
-      "path": "assets/christmas/v58/domino/flags/CREDITS.md",
-      "bytes": 1993,
-      "sha256": "40423de59589266e887813433e9bfc9d79c30e7d83fd441631eeeac5a10e1418"
     },
     {
       "path": "assets/christmas/v58/domino/flags/france.png",
@@ -696,6 +781,456 @@
       "path": "assets/menus/private-lounge-v1.webp",
       "bytes": 1063166,
       "sha256": "43e88bc8ce49d012b2f85d21431f6830a4fd8f83a2e60567780b27a84db5d830"
+    },
+    {
+      "path": "assets/pixar-v61/seats/alexis-left.png",
+      "bytes": 305271,
+      "sha256": "1cb44a7704ff8eb703c2b0d49a586e5fe4f845da35d8728296d49ec30be028a3"
+    },
+    {
+      "path": "assets/pixar-v61/seats/alexis-right.png",
+      "bytes": 300998,
+      "sha256": "6de3f989f3da152811bc54b5048460a54267b969f1dd8d46b9199f13d7a3e95b"
+    },
+    {
+      "path": "assets/pixar-v61/seats/alexis-top.png",
+      "bytes": 327259,
+      "sha256": "be2d3e8d2fe726904a91da641de605da785588eb0403740c753c5acc20142e53"
+    },
+    {
+      "path": "assets/pixar-v61/seats/cedric-left.png",
+      "bytes": 364306,
+      "sha256": "95816a227adf0bc0772dd0b72c28cb80f8519b4425ac5b49bfb5359a7dcfcbb1"
+    },
+    {
+      "path": "assets/pixar-v61/seats/cedric-right.png",
+      "bytes": 368921,
+      "sha256": "a58f1ebc89fa5afe103e8c001204654f9e598304f727a91d8e6c0144b7606438"
+    },
+    {
+      "path": "assets/pixar-v61/seats/cedric-top.png",
+      "bytes": 405183,
+      "sha256": "817b63ad604b1be4ddf2899869f79239a1ba90ce1dea75e2822c924f5ae39943"
+    },
+    {
+      "path": "assets/pixar-v61/seats/chair-left.png",
+      "bytes": 58490,
+      "sha256": "570b1832c3de347a34e401404f5b77c74eca9f2f2188d20d8094fae2dd5b28fe"
+    },
+    {
+      "path": "assets/pixar-v61/seats/chair-right.png",
+      "bytes": 57860,
+      "sha256": "fd2c7e7b2fe5ae58268e8f00b0c6480dd5ec2477df7f9ce40504891bd2d82eeb"
+    },
+    {
+      "path": "assets/pixar-v61/seats/chair-top.png",
+      "bytes": 24600,
+      "sha256": "882d3d5d23e4879a2649e6e5f058aa39e435e8699a4d432c9e27b98e147d9259"
+    },
+    {
+      "path": "assets/pixar-v61/seats/christopher-left.png",
+      "bytes": 356340,
+      "sha256": "ddf7ba11ef53f12e34331aeb7fd413d0c15e25be2a39b26427b50241357bdad5"
+    },
+    {
+      "path": "assets/pixar-v61/seats/christopher-right.png",
+      "bytes": 368161,
+      "sha256": "609e1db9901c4ab4311d3780ee8f6dc62afbcedc2821183774eae4648dc45b6b"
+    },
+    {
+      "path": "assets/pixar-v61/seats/christopher-top.png",
+      "bytes": 401390,
+      "sha256": "34d4e18fd883bcd00533f68451837d3c830ef5cf1da223880e9aec399095e6ad"
+    },
+    {
+      "path": "assets/pixar-v61/seats/eddy-left.png",
+      "bytes": 416489,
+      "sha256": "8d7d737c3f49a11bcdaa7c06d3dacb7096964aed595ec770f1f8dd2bf0739d6b"
+    },
+    {
+      "path": "assets/pixar-v61/seats/eddy-right.png",
+      "bytes": 298014,
+      "sha256": "16584c6fa8696b2190811a26fa272d042c64a3be530b627bbcc2534c7a111838"
+    },
+    {
+      "path": "assets/pixar-v61/seats/eddy-top.png",
+      "bytes": 366665,
+      "sha256": "b7071bcdbc6959f5cf82e61afc349390f98459b1cf2c3c49925d9f7d3e225573"
+    },
+    {
+      "path": "assets/pixar-v61/seats/emmanuelle-left.png",
+      "bytes": 392595,
+      "sha256": "5727ffad6724730ddfc3edc1bda8c84889ed88d8302cf04f32507180ff76d3b9"
+    },
+    {
+      "path": "assets/pixar-v61/seats/emmanuelle-right.png",
+      "bytes": 361005,
+      "sha256": "3d505ecc08a6dfb0fddfd8c5159a4194ed1b21cccce7aec82891b0316f1d19f8"
+    },
+    {
+      "path": "assets/pixar-v61/seats/emmanuelle-top.png",
+      "bytes": 418663,
+      "sha256": "43093ca23ed8e49710d410a60a2ed2a0b771a018174b6d4de9a51ef20feb0810"
+    },
+    {
+      "path": "assets/pixar-v61/seats/jean-claude-left.png",
+      "bytes": 432510,
+      "sha256": "8e5e786a5cdc166ee70c207ac219e87213f4a0e82465dfd16d0693f3f5078347"
+    },
+    {
+      "path": "assets/pixar-v61/seats/jean-claude-right.png",
+      "bytes": 391917,
+      "sha256": "421b977551803acfb93207efcff06d28b6472d5955d18a1ebb7d24d51699c56b"
+    },
+    {
+      "path": "assets/pixar-v61/seats/jean-claude-top.png",
+      "bytes": 329175,
+      "sha256": "2bb03278b475e105043792fdf7efe09ab7393879629c23ed3e42d95837a2eeca"
+    },
+    {
+      "path": "assets/pixar-v61/seats/khalil-left.png",
+      "bytes": 403274,
+      "sha256": "415576d3e4225bb41839f375cd9a7bc918590063b6d2524322b0c352b627910a"
+    },
+    {
+      "path": "assets/pixar-v61/seats/khalil-right.png",
+      "bytes": 426191,
+      "sha256": "7a9a336dfc0c6e5261a0735fc44bf613668b2ec2d81eb0eace81487319bea1fa"
+    },
+    {
+      "path": "assets/pixar-v61/seats/khalil-top.png",
+      "bytes": 408098,
+      "sha256": "e3109728cd67709a723d2d794ff39a1712cf883a11f1a66f3e2e0a38155bf47a"
+    },
+    {
+      "path": "assets/pixar-v61/seats/ryad-left.png",
+      "bytes": 309807,
+      "sha256": "16df5597fa426ac12699559f458db4121d45ea53aadb4426472b91fecad2e247"
+    },
+    {
+      "path": "assets/pixar-v61/seats/ryad-right.png",
+      "bytes": 310577,
+      "sha256": "85b2a2253c609aa0dedc9b4196b4ffcc1fbe38b011227a11339d454713346941"
+    },
+    {
+      "path": "assets/pixar-v61/seats/ryad-top.png",
+      "bytes": 336481,
+      "sha256": "7a0eb09c15e09f6c0dd5f3f21b2360c809bfa7348567b23a6f8e4475393487c0"
+    },
+    {
+      "path": "assets/pixar-v61/seats/thomas-left.png",
+      "bytes": 506507,
+      "sha256": "808f0692887ca3634b9581c410ce48de8b34658852d18a3b067c4f280ccf731b"
+    },
+    {
+      "path": "assets/pixar-v61/seats/thomas-right.png",
+      "bytes": 428660,
+      "sha256": "ed908200e84a4945634760edfc610946857ab66c23d58ba0944dfc6f0fa440e7"
+    },
+    {
+      "path": "assets/pixar-v61/seats/thomas-top.png",
+      "bytes": 461059,
+      "sha256": "59fdb55c90d973621542cd2282faab345db949278c5cc0873cbb87c6d952c68e"
+    },
+    {
+      "path": "assets/pixar-v61/videos/cedric-left-idle-transparent.webm",
+      "bytes": 525112,
+      "sha256": "2455ac08a64103c9767f15e36ef67f6a36b58ac2e4bae95d82799f9642da7fca"
+    },
+    {
+      "path": "assets/pixar-v61/videos/cedric-right-idle-transparent.webm",
+      "bytes": 545066,
+      "sha256": "b9f36e2c037c483727f207c305f584c703e7b43b60b4c7aabe128f8c4c051551"
+    },
+    {
+      "path": "assets/pixar-v61/videos/cedric-top-idle-transparent.webm",
+      "bytes": 586734,
+      "sha256": "2c83412f787c5c7d78bb0a7322925cb801a9c44d7edbae81d802cec7f2ee0a06"
+    },
+    {
+      "path": "assets/pixar-v61/videos/christopher-left-idle-transparent.webm",
+      "bytes": 459928,
+      "sha256": "b8f96db3c47d7458006d5a47e9e80914caf833b0eb903bd197970589db079df9"
+    },
+    {
+      "path": "assets/pixar-v61/videos/christopher-right-idle-transparent.webm",
+      "bytes": 333215,
+      "sha256": "a110e1478d7bf22bcac77c8b5a3f79ce5ca3b5494d3deef1897d8a00cbd17db6"
+    },
+    {
+      "path": "assets/pixar-v61/videos/christopher-top-idle-transparent.webm",
+      "bytes": 345368,
+      "sha256": "f8cbe89d41a280cf2c75002cbaadca6254009259fa274f21ce2ac50dc77aca5e"
+    },
+    {
+      "path": "assets/pixar-v61/videos/khalil-left-idle-transparent.webm",
+      "bytes": 487172,
+      "sha256": "ebeff49ef51ec9d3a7100d583121a184da210b3629094225491447b05082f626"
+    },
+    {
+      "path": "assets/pixar-v61/videos/khalil-right-idle-transparent.webm",
+      "bytes": 457762,
+      "sha256": "27a6cf3d5efa432514036326a4f07da633fe6a2fd492d013741e05684b05a0e8"
+    },
+    {
+      "path": "assets/pixar-v61/videos/khalil-top-idle-transparent.webm",
+      "bytes": 500731,
+      "sha256": "102384222745ee72414db5bfdc7a02ab8f81cfb4b52423642e71c92447306c2b"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-angry-transparent.webm",
+      "bytes": 1114725,
+      "sha256": "05b565b2d51601f42561843b08ee12974d09f35613cd2e518cb609bc456177eb"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-applause-transparent.webm",
+      "bytes": 1326426,
+      "sha256": "049783dd2665987e81b7509966a71cca126f5c3f0f8166e648854a319848d71f"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-catherine-transparent.webm",
+      "bytes": 1407984,
+      "sha256": "a0766dde81a59b420dd08f6fe4f9b9b5cbd54f3dd5dc5f06012ff2300e31958f"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-clock-transparent.webm",
+      "bytes": 1315310,
+      "sha256": "04a84c811a8db950eae34685a358923c16a2c176d33d26b6a82e747d716f8862"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-cool-transparent.webm",
+      "bytes": 1235817,
+      "sha256": "6f3f5b5b7a653cf8e321fac29a670eddc4e47a7ab8b08b80bc5742e4c9af2088"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-cry-transparent.webm",
+      "bytes": 1215059,
+      "sha256": "554c3b42ac71020897d3489320a2c23ad0fa94b4dfb61c6ecff6855e7ae58eac"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-cuthead-transparent.webm",
+      "bytes": 1083241,
+      "sha256": "c3a82fe3ab6e9d28bd2aa14766391b418e43147b2a04bd67fdc1f67f53cf6b9f"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-doubtful-transparent.webm",
+      "bytes": 969436,
+      "sha256": "f05a2f027740fd4cefae22cbfd5cd8314187120bd448ab27e6b243c3b599ca54"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-food-transparent.webm",
+      "bytes": 1457819,
+      "sha256": "a80ecb57e96c5914fcd6453e3e26ee79c5a7aaf269c84aa2c726dcf2b9c61b03"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-frustrated-transparent.webm",
+      "bytes": 1326395,
+      "sha256": "abd90fdc2b70611f7a29e10be31dc8a87346fc519c3f4fea58bf9da137b39428"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-hematte-transparent.webm",
+      "bytes": 1202709,
+      "sha256": "accfc4232cbae814ca12ca684cf9e7d10a69bf3e7ac0b62286e15e6255c76896"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-idle-transparent.webm",
+      "bytes": 1241760,
+      "sha256": "1e3f47f4c44b59158bce09183f8c134ce222b4daa881bce4b9c479f73a4da81b"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-laugh-transparent.webm",
+      "bytes": 1292489,
+      "sha256": "56767a017e7b3f184987406d23315a61d51c398eb22b7e2b277adbbd02ce861f"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-panic-transparent.webm",
+      "bytes": 1315835,
+      "sha256": "9ab55f6e508eaf990129e1cdc13b38d6dbcb0f96936d908c7aa0823bd1edbec8"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-papy-transparent.webm",
+      "bytes": 1078702,
+      "sha256": "25dc35977bb8a32ad04f38984d4ffd578aa10a3bc412d00da7a888da101955f2"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-play-transparent.webm",
+      "bytes": 1527372,
+      "sha256": "1405c91d9e1c44a5e72955eb89180c37dc2cd86caff1f57c604c38489f7045f5"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-pray-transparent.webm",
+      "bytes": 1184118,
+      "sha256": "7be3b96a0f2dacbb80b920de2ff60723b8c4d652275cadfb822ea84b814f870a"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-suzanne-transparent.webm",
+      "bytes": 1113645,
+      "sha256": "ec0a26e16bd1abf28a5c266b7671dbd7fc0a577a773e83bf856d57854c92b340"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-thatsgood-transparent.webm",
+      "bytes": 1037161,
+      "sha256": "b036fcd706c210d5853a7eed622a593cc28a929640e83559be2f6d5404f55e06"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-think-transparent.webm",
+      "bytes": 1084831,
+      "sha256": "a322edf02f3ed892362a66effdc58cb7c0a937e5baa9348bd3ae5957616798bc"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-aid-transparent.webm",
+      "bytes": 1419243,
+      "sha256": "57b36bc844b90c1b5e0170de3bda9abbb9a21f123a750b1c8c670e8e008d0542"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-boss-transparent.webm",
+      "bytes": 1312269,
+      "sha256": "8bd09e519126e39b0b6f94e490b6ecc0a191ee206217c8b2cf684e378534d24d"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-chattard-transparent.webm",
+      "bytes": 1354150,
+      "sha256": "d0d614443b11783584c0dfdd7d58ebaba60543e1feffae2084990bfd98c7267c"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-clock-transparent.webm",
+      "bytes": 1140154,
+      "sha256": "da72441ca67fecc1f8cb94f641e18f519aeeb2aea4866c3d098f9ad3c4f1acf3"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-cuthead-transparent.webm",
+      "bytes": 1050660,
+      "sha256": "c6dc5987b9024ee27524005635e33c4b843ea8f309c5b00271cc9fb04e223e33"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-cvousquifait-transparent.webm",
+      "bytes": 1110988,
+      "sha256": "b44e3dffd37b8ebdc0c509256497e216a90f6e04e1b1fc6075871c1bb7184f3b"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-enculax-transparent.webm",
+      "bytes": 1306625,
+      "sha256": "311469b26b4c72dcc0582040ff1a6b59eaf3b52f32c5c94ed0309b9875cae7b2"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-loser-transparent.webm",
+      "bytes": 1170703,
+      "sha256": "5a65eb3b4ff7357646c438053208421ebf617ea4300672334c44ce1618503283"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-pig-transparent.webm",
+      "bytes": 1058409,
+      "sha256": "03d42eb142b52eb20537b03f7e6276313f1d74330c107e63d9b95c2dd73348e2"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-pigforever-transparent.webm",
+      "bytes": 1050326,
+      "sha256": "c70d5b2f25e0be2bbf286ed0ae62178cfe2fd294f4c49df284944ad514981dd1"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-sakamache-transparent.webm",
+      "bytes": 1252653,
+      "sha256": "4852ef69846acac6b1cd23735eda2a20df9ef8a83461574efe1e2f6c55c404c0"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-smallkeeper-transparent.webm",
+      "bytes": 1178747,
+      "sha256": "e39f5aff9f14159c901707fa6d1565bcf47b10c2e065ba7d5d13a8b1dde2b7c0"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-unplayable-transparent.webm",
+      "bytes": 1425817,
+      "sha256": "5df8e7f64ca9e50e5be9ab29d6e39112666b91d55ca8e0a50763175ea34b5833"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-left-vivalgeria-transparent.webm",
+      "bytes": 1347213,
+      "sha256": "bda699fdb5edd5b4ee49f552cd485078c6339b391d1398b867ac24941c87fb6f"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-aid-transparent.webm",
+      "bytes": 1329846,
+      "sha256": "e702eb66a2b708dda5730f70498e1ab3c8bd121e8401f977a9d5ad65ff596273"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-boss-transparent.webm",
+      "bytes": 1424531,
+      "sha256": "dfad644c1ae979bf29598c2753d5d7edcfdfc2badb0f54618536c54b276438e5"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-chattard-transparent.webm",
+      "bytes": 1190652,
+      "sha256": "d72c5fe2048172f694b7315aed0e03365cf3c8e012bc252e34b79dcbabd4006a"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-clock-transparent.webm",
+      "bytes": 1245104,
+      "sha256": "b1a4731755e5a747124562abe3ae9a93e102dad035fe8d1dec425169f1c4f2fa"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-cuthead-transparent.webm",
+      "bytes": 1020685,
+      "sha256": "7967e3861afae571b234055ab936987083589fd1bd91786edcc3df688e6d41be"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-cvousquifait-transparent.webm",
+      "bytes": 1179922,
+      "sha256": "e960d914f2c3b5af5eabbcc21bbb6279f6586305b67d275b25cf5bae3b58f46d"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-enculax-transparent.webm",
+      "bytes": 1193261,
+      "sha256": "c26bc077e9000091a5d0320693f4496d41eadf405b6825a3ebef49deea462947"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-loser-transparent.webm",
+      "bytes": 1092769,
+      "sha256": "059cd0b6c8b605fde9e5b00c7c9d0be7aa07399e932695fde3fb5a2f63870007"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-pig-transparent.webm",
+      "bytes": 1131234,
+      "sha256": "0999dbec7b1e547ff2f6b749ded3759dc63a8074fa02169198bc10d33349b298"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-pigforever-transparent.webm",
+      "bytes": 1178732,
+      "sha256": "ebdabb07caaf02dd4cccd625a687cc7acb3c5e4ecff6d3196175a8fc8ac25b0b"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-sakamache-transparent.webm",
+      "bytes": 1235052,
+      "sha256": "678fe2c96ac1e5469bf0a183e0a5dc781ff46a06dd82f3ccdc8147f8b5b99d86"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-smallkeeper-transparent.webm",
+      "bytes": 1020137,
+      "sha256": "75ae07c5c0faff51f58e044a7cba049dc253549c01a2397865775724446a35d6"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-unplayable-transparent.webm",
+      "bytes": 1395764,
+      "sha256": "e529cdfa9700ba5a2cc735930938e1de64578b193fe5e457a8a5ac9bbf74d031"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-to-right-vivalgeria-transparent.webm",
+      "bytes": 1373506,
+      "sha256": "5f0af03782b29d24c9d87d4ffd8b678703e2dfd2328fb30f1b19c4fcece41073"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-toilet-transparent.webm",
+      "bytes": 1446507,
+      "sha256": "d57f558cbb06f89113164c5cab1cc4330d6af41282da95639aab47643469103c"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-trophy-transparent.webm",
+      "bytes": 2393726,
+      "sha256": "c31652d1755991f939df20caaec93d8f8551cde1408cd297021d1a56e845c102"
+    },
+    {
+      "path": "assets/pixar-v61/videos/thomas/thomas-working-transparent.webm",
+      "bytes": 1546334,
+      "sha256": "ac993d00fc49f03db81ad289742fa07882866f4ff9f038c280f9b43013ede9b7"
     },
     {
       "path": "assets/players-cutout-v15/alexis/alexis-left-local-v1.png",
@@ -1583,6 +2118,16 @@
       "sha256": "016c8598de90ca7b9e6c5a0420ae28e436d5c6c9e0ee88ac6bbed07326f004b3"
     },
     {
+      "path": "assets/poker-v27/README.md",
+      "bytes": 1847,
+      "sha256": "f8abfb621dc5e95abf5ce2583b9701758ed2ec00b3b1ce19c0779887b346a324"
+    },
+    {
+      "path": "assets/poker-v27/cards/LICENSE",
+      "bytes": 1095,
+      "sha256": "fe677a80c2b4ff84c482d46903cde46df6920636061e28779e9248a38b90b832"
+    },
+    {
       "path": "assets/poker-v27/cards/jack_of_clubs.svg",
       "bytes": 460477,
       "sha256": "bcc2997dce357462ed367d7ffca91ba6d73441b6e49614d17b112658ee9f1434"
@@ -1621,11 +2166,6 @@
       "path": "assets/poker-v27/cards/king_of_spades.svg",
       "bytes": 410382,
       "sha256": "5902f595c43d78096b9a053bf8f7f7ca24646c1c887b3b6b5b685416907d81e5"
-    },
-    {
-      "path": "assets/poker-v27/cards/LICENSE",
-      "bytes": 1095,
-      "sha256": "fe677a80c2b4ff84c482d46903cde46df6920636061e28779e9248a38b90b832"
     },
     {
       "path": "assets/poker-v27/cards/queen_of_clubs.svg",
@@ -1693,11 +2233,6 @@
       "sha256": "0b553964d2709b62c1a085c52a126806e991eb6a40a5855613331e9ded05b37a"
     },
     {
-      "path": "assets/poker-v27/README.md",
-      "bytes": 1847,
-      "sha256": "f8abfb621dc5e95abf5ce2583b9701758ed2ec00b3b1ce19c0779887b346a324"
-    },
-    {
       "path": "assets/poker-v27/room.png",
       "bytes": 2088848,
       "sha256": "04ef062ce12c0f79d5238d96e1e4e527c5c84f53782fc7c56c45c07f79e09821"
@@ -1706,6 +2241,11 @@
       "path": "assets/poker-v27/room.webp",
       "bytes": 1553124,
       "sha256": "780ff1c523694655b30ea2c6121c0eae6c1b8f605c166a8987e846c5af0419d8"
+    },
+    {
+      "path": "assets/poker-v29/README.md",
+      "bytes": 5273,
+      "sha256": "b8d31c968ebc7dfd0fc22572885132708ba77f7075bfafbc75469d81c9f0ff62"
     },
     {
       "path": "assets/poker-v29/back.png",
@@ -1746,11 +2286,6 @@
       "path": "assets/poker-v29/queen.webp",
       "bytes": 2375432,
       "sha256": "513a0891f9426e47a67ff6c6221b779a5101d3f21873ccc33a36eb32cd6c7834"
-    },
-    {
-      "path": "assets/poker-v29/README.md",
-      "bytes": 5273,
-      "sha256": "b8d31c968ebc7dfd0fc22572885132708ba77f7075bfafbc75469d81c9f0ff62"
     },
     {
       "path": "assets/poker-v29/stock.png",
@@ -2203,94 +2738,9 @@
       "sha256": "52f82f57b29d886231440a76965e0f3d51d35bf9f4d1abb63bd3acae5f441699"
     },
     {
-      "path": "DOMINO-V39.md",
-      "bytes": 1531,
-      "sha256": "c2adb54c81d9e5ff1abe70715d9e16479ae1d71057692027209d06528dccbc7c"
-    },
-    {
-      "path": "DOMINO-V50.md",
-      "bytes": 3840,
-      "sha256": "eab42f1295431d4aefe2fd13c75d8f5f5ec58158216cbe0e3dc3c82bacbdf2fa"
-    },
-    {
-      "path": "DOMINO-V51.md",
-      "bytes": 2990,
-      "sha256": "3aec6518d8a275bf6fb2dbced73a2812ff7702943e82df1910ec6f813c91868f"
-    },
-    {
-      "path": "DOMINO-V52.md",
-      "bytes": 1764,
-      "sha256": "e836c8abfd375b37435d71873914f40b96ac53a573a87d4b4a7b3979fda8a43f"
-    },
-    {
-      "path": "DOMINO-V53.md",
-      "bytes": 2107,
-      "sha256": "e0fc2da5ea027468cc9644cc6382bfd586ec1d865c7e0c01c5b78ca75e7ea256"
-    },
-    {
-      "path": "DOMINO-V54.md",
-      "bytes": 2265,
-      "sha256": "59f10251bde297f6e1f128dfb23251fbd27ad0fbb969c2274cf56f594121b871"
-    },
-    {
-      "path": "DOMINO-V55.md",
-      "bytes": 4293,
-      "sha256": "db26f1a75c378ae58b9448b06d93d2fbc4f32e1c2146d8687dac2042160d39f1"
-    },
-    {
-      "path": "DOMINO-V56.md",
-      "bytes": 1534,
-      "sha256": "39c13b5f4a857f70851a86d38bfcc97ddb337b50c1b0d0843f9311cd686e7498"
-    },
-    {
-      "path": "DOMINO-V57.md",
-      "bytes": 3312,
-      "sha256": "ebc30fba38a329f5609ba01a291f94271dfde42dd1686b5363f8d84bded71c99"
-    },
-    {
-      "path": "DOMINO-V58-NOEL.md",
-      "bytes": 8330,
-      "sha256": "dcc7dec730156af8dc67abf33ef5fd861c3dc118efeb37c3a3c5221432fc36a0"
-    },
-    {
       "path": "index.html",
-      "bytes": 18381,
-      "sha256": "d378ab08ec6389f59746b1db8988917d52cf65551020224f560d1020a0461f5e"
-    },
-    {
-      "path": "LISEZ-MOI.txt",
-      "bytes": 27845,
-      "sha256": "7b8c5cbeb89a5c5f49c1bafc6742a9f8a69351de88e2c3a382a539190ba6516c"
-    },
-    {
-      "path": "POKER-V27.md",
-      "bytes": 1622,
-      "sha256": "9a1f45f33d621a8260d50a5274be55cd856f29441b1c33f60a83bd6af08443cc"
-    },
-    {
-      "path": "POKER-V28.md",
-      "bytes": 947,
-      "sha256": "8b0f60bb0e5e89d2497e729a717aec0436083d30631cc395a0d805ba7a60031d"
-    },
-    {
-      "path": "POKER-V29.md",
-      "bytes": 1160,
-      "sha256": "fade464c352b42ee21dc13ffc22142bb7a90e3ee05218d75c3dd31a917094cc3"
-    },
-    {
-      "path": "POKER-V30.md",
-      "bytes": 2823,
-      "sha256": "cb4558be102e40ac1547788b7b9f787e517c0d91444cde6e93258bdbd27fe720"
-    },
-    {
-      "path": "POKER-V31.md",
-      "bytes": 5091,
-      "sha256": "ff5b1ad5a9dff209603766a77492be9d9f8afdfb9e065c444740c70677feaf44"
-    },
-    {
-      "path": "README.md",
-      "bytes": 18,
-      "sha256": "ca460fe987ecea972d44cb8a6b81265c313a076edb00648627ef0007f8467180"
+      "bytes": 18458,
+      "sha256": "917eabdabf71b254404c52c333585e2c4133046faac99794e50371190253297f"
     },
     {
       "path": "src/config/christmas.js",
@@ -2394,8 +2844,8 @@
     },
     {
       "path": "src/main.js",
-      "bytes": 160,
-      "sha256": "0a7e4fe588821439fd3ce1f6104cf816e08fcc04bf62ffd17ce1f4ca96bab1be"
+      "bytes": 163,
+      "sha256": "6df899687bc6e275dab610ae3fae030fd0eb1dcf302711abac9f0576b0cffcfc"
     },
     {
       "path": "src/online/club-presentation.js",
@@ -2419,8 +2869,8 @@
     },
     {
       "path": "src/online/online-app.js",
-      "bytes": 100261,
-      "sha256": "9520e05a4fa495ee37a6286b8f81ef141f7396a41c5e45663fc30ab78d06618f"
+      "bytes": 101236,
+      "sha256": "92f33e73abee6d18bfa9ace2f448388c7bf116c1cac219a7930c317c26206159"
     },
     {
       "path": "src/online/play-intent.js",
@@ -2754,8 +3204,8 @@
     },
     {
       "path": "src/ui/domino-celebration.js",
-      "bytes": 4721,
-      "sha256": "57c3ef6118c30ea333e1774461c4a1145a98d9d8473f612922ab750147d6dfce"
+      "bytes": 5849,
+      "sha256": "3d7b9ba5e7644f6c0ac1d019fad09c358a6119c4681d9b7a20af773a63f140ad"
     },
     {
       "path": "src/ui/domino-environment.js",
@@ -2774,13 +3224,13 @@
     },
     {
       "path": "src/ui/domino-throw-gesture.js",
-      "bytes": 6435,
-      "sha256": "9a09e7eddb4692e962e9c45ec3621c8811decce5bd885b33af0c243dac8d35ef"
+      "bytes": 6880,
+      "sha256": "e054890fd653fb30706b245d9241b38236fa61cb20268f5f4d74af35d47a463b"
     },
     {
       "path": "src/ui/domino-throw.js",
       "bytes": 7499,
-      "sha256": "2338287f096895ea8fc83ca12c7a82ed77378180bb394c84355577d72f6996cd"
+      "sha256": "c58101202520800b4a4a6f6856d9682d215d60384421011139a23492517af304"
     },
     {
       "path": "src/ui/environment-animator.js",
@@ -2871,6 +3321,11 @@
       "path": "src/ui/pagination.js",
       "bytes": 472,
       "sha256": "70fe756aea59b071b06ec67dc976445a451e8ca4bc9bb785c600e0c6efe59569"
+    },
+    {
+      "path": "src/ui/pixar-seats.js",
+      "bytes": 20086,
+      "sha256": "0ffc78dd9a655a75b18489aa6368baecb38f4cf92f32bc4f52e08ec6dbdbb6a7"
     },
     {
       "path": "src/ui/player-medallion.js",
@@ -3061,6 +3516,11 @@
       "path": "styles/opening-mascot.css",
       "bytes": 2100,
       "sha256": "cbfa9420a043d27b2149359a580b5883a9adf8ff3c45b87589fdd84bcdb9256a"
+    },
+    {
+      "path": "styles/pixar-seats-v61.css",
+      "bytes": 3310,
+      "sha256": "0a83dca8e8bde7da3e1a7a7c25ec145e90301dd147f3f8b8f65e0ddd7ece9ce3"
     },
     {
       "path": "styles/poker-portal-v36.css",
